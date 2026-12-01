@@ -7,6 +7,6 @@ I'm Mrinmoy. I work between backend and infrastructure: databases, queues, email
 **[burnrate](https://github.com/goromlagche/burnrate)** &nbsp;·&nbsp; today's AI coding cost and quota left, right in your status bar<br>
 **[MailDoctor](https://maildoctor.dev)** &nbsp;·&nbsp; why your email lands in spam, and the DNS records that fix it
 
-<sub>`go` `ruby` `rails` `postgres` `mysql` `queues` `email deliverability` `infrastructure` `cost optimization`</sub>
+<sub>`ruby` `rails` `postgres` `mysql` `clickhouse` `queues` `email deliverability` `infrastructure` `cost optimization`</sub>
 
 [mrinmoydas.com](https://mrinmoydas.com) &nbsp;·&nbsp; [X](https://x.com/goromlagche) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mrinmoy-das-3035387b)
