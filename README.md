@@ -1,10 +1,12 @@
-### Hi, I'm Mrinmoy
+<a href="https://mrinmoydas.com"><picture><source media="(prefers-color-scheme: dark)" srcset="band-dark.svg"><img src="band-light.svg" alt="Flat monitoring graphs with an occasional spike" width="100%"></picture></a>
 
-I work between backend and infrastructure: databases, queues, email that actually arrives, and making all of it faster and cheaper. On the side I build the tools I want to use when nothing good enough exists.
+### Quiet systems, *clean signals.*
 
-- **[burnrate](https://github.com/goromlagche/burnrate)**: today's AI coding cost and quota left for Claude Code, Codex, OpenCode and agy, in your status bar.
-- **[MailDoctor](https://maildoctor.dev)**: why your email lands in spam, and the DNS records that fix it.
+I'm Mrinmoy. I work between backend and infrastructure: databases, queues, email that actually arrives, and making all of it faster and cheaper. On the side I build the tools I want to use when nothing good enough exists.
 
-`go` `ruby` `rails` `postgres` `mysql` `queues` `email deliverability` `infrastructure` `cost optimization`
+**[burnrate](https://github.com/goromlagche/burnrate)** &nbsp;·&nbsp; today's AI coding cost and quota left, right in your status bar<br>
+**[MailDoctor](https://maildoctor.dev)** &nbsp;·&nbsp; why your email lands in spam, and the DNS records that fix it
 
-[mrinmoydas.com](https://mrinmoydas.com) · [X](https://x.com/goromlagche) · [LinkedIn](https://www.linkedin.com/in/mrinmoy-das-3035387b)
+<sub>`go` `ruby` `rails` `postgres` `mysql` `queues` `email deliverability` `infrastructure` `cost optimization`</sub>
+
+[mrinmoydas.com](https://mrinmoydas.com) &nbsp;·&nbsp; [X](https://x.com/goromlagche) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mrinmoy-das-3035387b)
